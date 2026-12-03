@@ -48,7 +48,9 @@ The database follows normalization principles from 1NF to 5NF to reduce redundan
 - Execute SQL queries, joins, and subqueries.
 
 ## Application Screenshots
+### Project Output – Dashboard and Analytics Graph
 
+![Project Dashboard and Analytics Graph](project-output.png)
 The application provides a Review Sentiment Dashboard with sentiment filtering and an Analytics Graph for visualizing review distributions.
 
 ## Dataset
